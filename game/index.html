@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pasar Pagi — Spot the Difference · 5 scenes · 50 differences</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="app">
+  <header id="hud">
+    <div id="brand">
+      <h1>Pasar Pagi</h1>
+      <p>Spot the Difference · 5 scenes · 50 differences</p>
+    </div>
+    <div id="stats" aria-label="Game status">
+      <div class="stat big"><span id="remaining">10</span><label>left to find</label></div>
+      <div class="stat"><span id="timer">4:00</span><label>time</label></div>
+      <div class="stat"><span id="score">0</span><label>score</label></div>
+      <div class="stat"><span id="streak">×1</span><label>combo</label></div>
+      <div class="stat"><span id="hints">3</span><label>hints</label></div>
+    </div>
+    <div id="controls">
+      <button id="btn-hint" type="button">Hint (H)</button>
+      <button id="btn-pause" type="button">Pause (P)</button>
+      <button id="btn-restart" type="button">Restart (R)</button>
+    </div>
+  </header>
+
+  <div id="timerbar-wrap" aria-hidden="true"><div id="timerbar"></div></div>
+
+  <nav id="scene-row" aria-label="Scenes">
+    <div id="chips"></div>
+    <p id="scene-title"></p>
+    <p id="message" role="status" aria-live="polite"></p>
+  </nav>
+
+  <section id="panels">
+    <figure class="panel" id="panel-left">
+      <figcaption>Original</figcaption>
+      <div class="stage" data-panel="left"></div>
+    </figure>
+    <figure class="panel" id="panel-right">
+      <figcaption>Changed</figcaption>
+      <div class="stage" data-panel="right"></div>
+    </figure>
+    <div id="overlay" hidden>
+      <div id="overlay-card">
+        <h2 id="overlay-title"></h2>
+        <p id="overlay-text"></p>
+        <button id="overlay-btn" type="button"></button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p id="log"></p>
+    <p id="howto">Click a difference in either picture · wrong click −5s · hover for the magnifier ·
+      arrow keys move the lens, Tab switches picture, Enter guesses · H hint · P pause · R restart</p>
+  </footer>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

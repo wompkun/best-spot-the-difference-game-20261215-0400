@@ -1,0 +1,1 @@
+{"description":"Pasar Pagi — Spot the Difference: 5 scenes, 50 differences in one Nusantara market town.","name":"pasar-pagi-spot-the-difference","private":true,"scripts":{"shots":"node tools/shots.mjs","test":"node --test tests/game.test.mjs"},"type":"module"}
